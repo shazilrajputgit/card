@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+    box-sizing: border-box;
+}
+
+
+.box {
+    background-color: #1C3D76;
+    width: 550px;
+    height: 350px;
+    border-radius: 15px;
+    margin: 30px;
+}
+
+.box1 {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.ubl,
+.wifi {
+    padding: 15px;
+}
+
+.sim {
+    margin-left: 44px;
+}
+
+.num {
+    display: flex;
+}
+
+.number {
+    display: flex;
+    padding: 10px;
+    gap: 28px;
+    margin-left: 45px;
+}
+
+p {
+    font-weight: 300;
+    font-size: 1rem;
+
+}
+
+.mastercard {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 50%;
+}
+
+.para {
+    font-size: 0.68rem;
+}
+
+.box3 {
+    /* margin: 8px; */
+    padding-top: 10px;
+    padding-left: 10px;
+
+}
+
+.black {
+    background-color: black;
+    height: 40px;
+    border-radius: 4px;
+}
+
+.side {
+    display: flex;
+    gap: 25px;
+    /* border: 1px solid black; */
+}
+
+.firstimg {
+    padding-left: 18px;
+    padding-top: 12px;
+    /* margin-top: 10px; */
+}
+
+.text2 {
+    display: flex;
+    justify-content: space-between;
+}
+
+.content p {
+    font-size: 0.5rem;
+    padding-left: 89px;
+    /* border: 1px solid black; */
+    margin-top: -27px;
+}
+
+.box10 {
+    background-color: #1C3D76;
+    width: 550px;
+    height: 350px;
+    border-radius: 15px;
+    margin: 30px;
+
+}
+
+.div1 img {
+    padding-left: 25px;
+    position: relative;
+    top: -90px;
+    /* border: 1px solid black; */
+}
+
+.arrow {
+    display: flex;
+    padding-left: 32%;
+    gap: 20px;
+    position: relative;
+    top: -26px;
+    /* border: 1px solid black; */
+}
+
+.arrow img {
+    width: 75px;
+    height: 40px;
+}
+
+.last {
+    position: relative;
+    top: -300px;
+    font-size: 0.7rem;
+    padding-left: 75%;
+    line-height: 9px;
+}
